@@ -1,0 +1,4 @@
+interface:
+  display_name: "Phase Execute"
+  short_description: "Execute a validated solution plan"
+  default_prompt: "Use $phase-execute to break the validated plan into verifiable units, implement them with tests, repair build failures, and track progress."

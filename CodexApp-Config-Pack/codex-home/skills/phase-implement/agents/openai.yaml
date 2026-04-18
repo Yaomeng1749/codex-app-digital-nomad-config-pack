@@ -1,0 +1,4 @@
+interface:
+  display_name: "Phase Implement"
+  short_description: "Implement an approved plan with TDD"
+  default_prompt: "Use $phase-implement to execute the approved plan with tests, focused code changes, build repair, and progress tracking."

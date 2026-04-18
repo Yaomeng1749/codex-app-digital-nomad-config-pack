@@ -1,0 +1,4 @@
+interface:
+  display_name: "Phase Auto"
+  short_description: "Run the full phased workflow"
+  default_prompt: "Use $phase-auto to classify this request, choose the software-delivery or solution-design route, run each phase with bounded retries, and produce a final status report."

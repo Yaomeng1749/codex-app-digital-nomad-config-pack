@@ -1,0 +1,4 @@
+interface:
+  display_name: "Phase Review"
+  short_description: "Review code quality and security"
+  default_prompt: "Use $phase-review to inspect the current change set for correctness, maintainability, language-specific risks, security issues, and optional multi-model review findings."

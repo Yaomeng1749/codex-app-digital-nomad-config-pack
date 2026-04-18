@@ -1,0 +1,4 @@
+interface:
+  display_name: "Phase Ship"
+  short_description: "Prepare final delivery or PR"
+  default_prompt: "Use $phase-ship to run final verification, prepare commits, draft the PR summary and test plan, and report delivery status."

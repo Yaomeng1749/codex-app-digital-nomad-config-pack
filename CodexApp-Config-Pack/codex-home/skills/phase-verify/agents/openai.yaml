@@ -1,0 +1,4 @@
+interface:
+  display_name: "Phase Verify"
+  short_description: "Final verification after execution"
+  default_prompt: "Use $phase-verify to perform final code review, security review, E2E checks, multi-model review when available, and PR preparation."

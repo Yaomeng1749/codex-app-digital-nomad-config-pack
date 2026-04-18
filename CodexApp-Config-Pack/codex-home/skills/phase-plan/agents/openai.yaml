@@ -1,0 +1,4 @@
+interface:
+  display_name: "Phase Plan"
+  short_description: "Turn research into an executable plan"
+  default_prompt: "Use $phase-plan to convert the requirement or research output into acceptance criteria, an implementation plan, test strategy, risks, and next steps."

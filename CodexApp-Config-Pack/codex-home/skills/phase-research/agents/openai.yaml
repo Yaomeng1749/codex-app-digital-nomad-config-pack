@@ -1,0 +1,4 @@
+interface:
+  display_name: "Phase Research"
+  short_description: "Research requirements before planning"
+  default_prompt: "Use $phase-research to investigate this request, search existing implementations, read project context, check documentation, question scope, and produce a concise research report."

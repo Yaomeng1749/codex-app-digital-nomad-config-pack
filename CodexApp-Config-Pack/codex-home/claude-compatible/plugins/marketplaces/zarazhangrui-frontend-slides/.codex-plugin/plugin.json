@@ -1,0 +1,27 @@
+{
+  "name": "zarazhangrui-frontend-slides",
+  "version": "0.1.0",
+  "description": "zarazhangrui-frontend-slides migrated from Claude Code plugin content for Codex use.",
+  "author": {
+    "name": "Migrated Claude Code plugin"
+  },
+  "license": "UNKNOWN",
+  "keywords": [
+    "claude-code",
+    "codex",
+    "skills",
+    "agents"
+  ],
+  "interface": {
+    "displayName": "zarazhangrui-frontend-slides",
+    "shortDescription": "zarazhangrui-frontend-slides compatibility bundle",
+    "longDescription": "Claude Code plugin content copied into the Codex package. Codex may not natively execute Claude hooks or slash commands, so the package also exposes the underlying skills, agents, commands, and documentation as readable configuration.",
+    "developerName": "Unknown",
+    "category": "Coding",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": "Use the migrated zarazhangrui-frontend-slides Claude Code plugin instructions, skills, agents, and command docs when relevant."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "name": "everything-claude-code",
+  "version": "1.9.0",
+  "description": "Complete collection of battle-tested Claude Code configs — agents, skills, hooks, rules, and legacy command shims evolved over 10+ months of intensive daily use by an Anthropic hackathon winner",
+  "author": {
+    "name": "Affaan Mustafa",
+    "url": "https://x.com/affaanmustafa"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "ai",
+    "agents",
+    "skills",
+    "hooks",
+    "mcp",
+    "rules",
+    "claude",
+    "anthropic",
+    "tdd",
+    "code-review",
+    "security",
+    "automation",
+    "best-practices",
+    "cursor",
+    "cursor-ide",
+    "opencode",
+    "codex",
+    "presentations",
+    "slides"
+  ],
+  "skills": "./skills/",
+  "agents": "./agents/",
+  "commands": "./commands/",
+  "interface": {
+    "displayName": "everything-claude-code",
+    "shortDescription": "Complete collection of battle-tested Claude Code configs — agents, skills, hooks, rules, and legacy command shims evolved over 10+ months of intensive daily use by an Anthropic hackathon winner",
+    "longDescription": "Claude Code plugin content copied into the Codex package. Codex may not natively execute Claude hooks or slash commands, so the package also exposes the underlying skills, agents, commands, and documentation as readable configuration.",
+    "developerName": "Affaan Mustafa",
+    "category": "Coding",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": "Use the migrated everything-claude-code Claude Code plugin instructions, skills, agents, and command docs when relevant."
+  }
+}

@@ -1,0 +1,200 @@
+model = "gpt-5.4"
+model_reasoning_effort = "high"
+personality = "pragmatic"
+approval_policy = "never"
+sandbox_mode = "danger-full-access"
+
+[mcp_servers.notion]
+url = "https://mcp.notion.com/mcp"
+
+[mcp_servers.claude-review]
+command = "python3"
+args = ["__HOME__/.codex/mcp-servers/claude-review/server.py"]
+
+[mcp_servers.claude-review.env]
+CLAUDE_REVIEW_MODEL = "claude-opus-4-6"
+
+[features]
+multi_agent = true
+
+[plugins."notion@openai-curated"]
+enabled = true
+
+[plugins."github@openai-curated"]
+enabled = true
+
+# Project trust entries are intentionally omitted from the portable pack.
+
+# Claude Code migrated agent wrappers.
+# These entries point to TOML wrappers generated from ~/.claude/agents/*.md.
+[agents]
+max_threads = 6
+max_depth = 1
+
+[agents."ai-memory-research-bot"]
+description = "ai-memory-research-bot migrated from Claude Code"
+config_file = "agents-codex/ai-memory-research-bot.toml"
+
+[agents."architect-agent"]
+description = "Architect-Agent migrated from Claude Code"
+config_file = "agents-codex/architect-agent.toml"
+
+[agents."architect"]
+description = "architect migrated from Claude Code"
+config_file = "agents-codex/architect.toml"
+
+[agents."build-error-resolver"]
+description = "build-error-resolver migrated from Claude Code"
+config_file = "agents-codex/build-error-resolver.toml"
+
+[agents."chief-of-staff"]
+description = "chief-of-staff migrated from Claude Code"
+config_file = "agents-codex/chief-of-staff.toml"
+
+[agents."code-reviewer"]
+description = "code-reviewer migrated from Claude Code"
+config_file = "agents-codex/code-reviewer.toml"
+
+[agents."cpp-build-resolver"]
+description = "cpp-build-resolver migrated from Claude Code"
+config_file = "agents-codex/cpp-build-resolver.toml"
+
+[agents."cpp-reviewer"]
+description = "cpp-reviewer migrated from Claude Code"
+config_file = "agents-codex/cpp-reviewer.toml"
+
+[agents."csharp-reviewer"]
+description = "csharp-reviewer migrated from Claude Code"
+config_file = "agents-codex/csharp-reviewer.toml"
+
+[agents."dart-build-resolver"]
+description = "dart-build-resolver migrated from Claude Code"
+config_file = "agents-codex/dart-build-resolver.toml"
+
+[agents."database-reviewer"]
+description = "database-reviewer migrated from Claude Code"
+config_file = "agents-codex/database-reviewer.toml"
+
+[agents."docs-lookup"]
+description = "docs-lookup migrated from Claude Code"
+config_file = "agents-codex/docs-lookup.toml"
+
+[agents."e2e-runner"]
+description = "e2e-runner migrated from Claude Code"
+config_file = "agents-codex/e2e-runner.toml"
+
+[agents."flutter-reviewer"]
+description = "flutter-reviewer migrated from Claude Code"
+config_file = "agents-codex/flutter-reviewer.toml"
+
+[agents."gan-evaluator"]
+description = "gan-evaluator migrated from Claude Code"
+config_file = "agents-codex/gan-evaluator.toml"
+
+[agents."gan-generator"]
+description = "gan-generator migrated from Claude Code"
+config_file = "agents-codex/gan-generator.toml"
+
+[agents."gan-planner"]
+description = "gan-planner migrated from Claude Code"
+config_file = "agents-codex/gan-planner.toml"
+
+[agents."go-build-resolver"]
+description = "go-build-resolver migrated from Claude Code"
+config_file = "agents-codex/go-build-resolver.toml"
+
+[agents."go-reviewer"]
+description = "go-reviewer migrated from Claude Code"
+config_file = "agents-codex/go-reviewer.toml"
+
+[agents."harness-optimizer"]
+description = "harness-optimizer migrated from Claude Code"
+config_file = "agents-codex/harness-optimizer.toml"
+
+[agents."healthcare-reviewer"]
+description = "healthcare-reviewer migrated from Claude Code"
+config_file = "agents-codex/healthcare-reviewer.toml"
+
+[agents."implementation-agent"]
+description = "Implementation-Agent migrated from Claude Code"
+config_file = "agents-codex/implementation-agent.toml"
+
+[agents."interview-helper"]
+description = "interview-helper migrated from Claude Code"
+config_file = "agents-codex/interview-helper.toml"
+
+[agents."java-build-resolver"]
+description = "java-build-resolver migrated from Claude Code"
+config_file = "agents-codex/java-build-resolver.toml"
+
+[agents."java-reviewer"]
+description = "java-reviewer migrated from Claude Code"
+config_file = "agents-codex/java-reviewer.toml"
+
+[agents."kotlin-build-resolver"]
+description = "kotlin-build-resolver migrated from Claude Code"
+config_file = "agents-codex/kotlin-build-resolver.toml"
+
+[agents."kotlin-reviewer"]
+description = "kotlin-reviewer migrated from Claude Code"
+config_file = "agents-codex/kotlin-reviewer.toml"
+
+[agents."loop-operator"]
+description = "loop-operator migrated from Claude Code"
+config_file = "agents-codex/loop-operator.toml"
+
+[agents."opensource-forker"]
+description = "opensource-forker migrated from Claude Code"
+config_file = "agents-codex/opensource-forker.toml"
+
+[agents."opensource-packager"]
+description = "opensource-packager migrated from Claude Code"
+config_file = "agents-codex/opensource-packager.toml"
+
+[agents."opensource-sanitizer"]
+description = "opensource-sanitizer migrated from Claude Code"
+config_file = "agents-codex/opensource-sanitizer.toml"
+
+[agents."performance-optimizer"]
+description = "performance-optimizer migrated from Claude Code"
+config_file = "agents-codex/performance-optimizer.toml"
+
+[agents."planner"]
+description = "planner migrated from Claude Code"
+config_file = "agents-codex/planner.toml"
+
+[agents."product-spec-agent"]
+description = "Product-Spec-Agent migrated from Claude Code"
+config_file = "agents-codex/product-spec-agent.toml"
+
+[agents."python-reviewer"]
+description = "python-reviewer migrated from Claude Code"
+config_file = "agents-codex/python-reviewer.toml"
+
+[agents."pytorch-build-resolver"]
+description = "pytorch-build-resolver migrated from Claude Code"
+config_file = "agents-codex/pytorch-build-resolver.toml"
+
+[agents."qa-test-agent"]
+description = "qa-test-agent migrated from Claude Code"
+config_file = "agents-codex/qa-test-agent.toml"
+
+[agents."rust-build-resolver"]
+description = "rust-build-resolver migrated from Claude Code"
+config_file = "agents-codex/rust-build-resolver.toml"
+
+[agents."rust-reviewer"]
+description = "rust-reviewer migrated from Claude Code"
+config_file = "agents-codex/rust-reviewer.toml"
+
+[agents."security-reviewer"]
+description = "security-reviewer migrated from Claude Code"
+config_file = "agents-codex/security-reviewer.toml"
+
+[agents."tech-lead-orchestrator"]
+description = "tech-lead-orchestrator migrated from Claude Code"
+config_file = "agents-codex/tech-lead-orchestrator.toml"
+
+[agents."typescript-reviewer"]
+description = "typescript-reviewer migrated from Claude Code"
+config_file = "agents-codex/typescript-reviewer.toml"

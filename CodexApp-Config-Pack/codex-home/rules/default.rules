@@ -1,0 +1,7 @@
+prefix_rule(pattern=["__HOME__/Desktop/dev/Projects/Aris_bot/scripts/sync_aris_dual_setup.sh"], decision="allow")
+prefix_rule(pattern=["python3", "-c", "import json,subprocess; proc=subprocess.Popen([\"__HOME__/.nvm/versions/node/v22.22.1/bin/codex\",\"mcp-server\"],stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.PIPE); req={\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"initialize\",\"params\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{},\"clientInfo\":{\"name\":\"probe\",\"version\":\"1.0\"}}}; payload=json.dumps(req).encode(); msg=f\"Content-Length: {len(payload)}\\r\\n\\r\\n\".encode()+payload; proc.stdin.write(msg); proc.stdin.flush(); import time; time.sleep(1); out=proc.stdout.peek(4096) if hasattr(proc.stdout,\"peek\") else b\"\"; err=proc.stderr.read1(4096) if hasattr(proc.stderr,\"read1\") else b\"\"; print(\"STDOUT_PREVIEW=\",out.decode(\"utf-8\",\"replace\")); print(\"STDERR_PREVIEW=\",err.decode(\"utf-8\",\"replace\")); proc.terminate(); proc.wait(timeout=3)"], decision="allow")
+prefix_rule(pattern=["npm", "run", "build"], decision="allow")
+prefix_rule(pattern=["npm", "run", "start"], decision="allow")
+prefix_rule(pattern=["/bin/zsh", "-lc", "lsof -i tcp:3000 -t | xargs kill -9 2>/dev/null || true"], decision="allow")
+prefix_rule(pattern=["pkill", "-f", "next start --hostname 127.0.0.1 --port 3000"], decision="allow")
+prefix_rule(pattern=["/bin/zsh", "-lc", "kill -9 $(lsof -t -i tcp:3000) 2>/dev/null || true"], decision="allow")

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Phase Test"
+  short_description: "Run validation and regression checks"
+  default_prompt: "Use $phase-test to run the relevant unit, integration, E2E, coverage, regression, and lightweight security checks for this change."

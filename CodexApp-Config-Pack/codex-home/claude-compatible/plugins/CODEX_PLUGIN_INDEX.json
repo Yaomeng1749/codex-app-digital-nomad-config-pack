@@ -1,0 +1,47 @@
+[
+  {
+    "name": "claude-cmux-skill",
+    "version": "0.1.0",
+    "path": "cache/claude-cmux-skill/.codex-plugin/plugin.json"
+  },
+  {
+    "name": "claude-plugins-official",
+    "version": "0.1.0",
+    "path": "cache/claude-plugins-official/.codex-plugin/plugin.json"
+  },
+  {
+    "name": "everything-claude-code",
+    "version": "0.1.0",
+    "path": "cache/everything-claude-code/.codex-plugin/plugin.json"
+  },
+  {
+    "name": "everything-claude-code",
+    "version": "1.9.0",
+    "path": "cache/everything-claude-code/everything-claude-code/1.9.0/.codex-plugin/plugin.json"
+  },
+  {
+    "name": "frontend-slides",
+    "version": "0.1.0",
+    "path": "cache/frontend-slides/.codex-plugin/plugin.json"
+  },
+  {
+    "name": "claude-cmux-skill",
+    "version": "0.1.0",
+    "path": "marketplaces/claude-cmux-skill/.codex-plugin/plugin.json"
+  },
+  {
+    "name": "claude-plugins-official",
+    "version": "0.1.0",
+    "path": "marketplaces/claude-plugins-official/.codex-plugin/plugin.json"
+  },
+  {
+    "name": "everything-claude-code",
+    "version": "1.9.0",
+    "path": "marketplaces/everything-claude-code/.codex-plugin/plugin.json"
+  },
+  {
+    "name": "zarazhangrui-frontend-slides",
+    "version": "0.1.0",
+    "path": "marketplaces/zarazhangrui-frontend-slides/.codex-plugin/plugin.json"
+  }
+]

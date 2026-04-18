@@ -1,0 +1,4 @@
+interface:
+  display_name: "Phase Design"
+  short_description: "Design solution options from a broad idea"
+  default_prompt: "Use $phase-design to turn this direction into candidate solutions, compare tradeoffs, apply first-principles simplification, and draft a design brief or PRD."
