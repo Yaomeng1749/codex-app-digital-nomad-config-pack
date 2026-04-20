@@ -31,6 +31,8 @@
 
 ## 快速安装
 
+### 全局安装
+
 ```bash
 git clone https://github.com/Yaomeng1749/codex-app-digital-nomad-config-pack.git
 cd codex-app-digital-nomad-config-pack/CodexApp-Config-Pack
@@ -48,6 +50,30 @@ bash install.sh
 
 ```text
 读取 ~/.codex/AGENTS.md，并列出可用 skills、agents-codex、commands、claude-compatible/plugins。
+```
+
+### 项目级安装
+
+如果不想把配置写入全局 `~/.codex`，可以只安装到某个项目目录：
+
+```bash
+git clone https://github.com/Yaomeng1749/codex-app-digital-nomad-config-pack.git
+cd codex-app-digital-nomad-config-pack/CodexApp-Config-Pack
+bash install.sh --scope project --project-dir /path/to/your/project
+```
+
+项目级安装会：
+
+- 把配置安装到 `/path/to/your/project/.codex/`
+- 在项目根目录创建或追加 `AGENTS.md` 入口说明
+- 如果项目已有 `AGENTS.md`，先生成 `AGENTS.md.backup-<timestamp>`
+- 不修改全局 `~/.codex`
+- 不复制 auth、installation id、session、history、sqlite、日志等本机状态
+
+安装后用 Codex App 打开该项目，并让 Codex 读取项目说明：
+
+```text
+读取当前项目的 AGENTS.md，并列出 .codex/ 下的 project-local skills、agents-codex、commands、claude-compatible/plugins。
 ```
 
 ## 阶段化自动化 Skills
@@ -192,7 +218,7 @@ CodexApp-Config-Pack/
 
 ### 会覆盖已有 Codex 配置吗？
 
-安装脚本会先备份当前 `~/.codex`，然后合并复制配置。
+默认全局安装会先备份当前 `~/.codex`，然后合并复制配置。项目级安装只写入目标项目的 `.codex/`，并备份项目根目录已有的 `AGENTS.md`。
 
 ### 为什么仓库里是文件夹而不是 zip？
 

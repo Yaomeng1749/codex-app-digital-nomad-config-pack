@@ -31,6 +31,8 @@ The public repository excludes local runtime state: login credentials, tokens, s
 
 ## Quick Install
 
+### Global Install
+
 ```bash
 git clone https://github.com/Yaomeng1749/codex-app-digital-nomad-config-pack.git
 cd codex-app-digital-nomad-config-pack/CodexApp-Config-Pack
@@ -48,6 +50,30 @@ After installation, restart Codex App and ask it to read the configuration:
 
 ```text
 Read ~/.codex/AGENTS.md and list the available skills, agents-codex, commands, and claude-compatible/plugins.
+```
+
+### Project-Level Install
+
+If you do not want to write into global `~/.codex`, install the pack into a single project:
+
+```bash
+git clone https://github.com/Yaomeng1749/codex-app-digital-nomad-config-pack.git
+cd codex-app-digital-nomad-config-pack/CodexApp-Config-Pack
+bash install.sh --scope project --project-dir /path/to/your/project
+```
+
+Project-level install will:
+
+- install the pack into `/path/to/your/project/.codex/`
+- create or append a project-root `AGENTS.md` entry
+- back up an existing `AGENTS.md` as `AGENTS.md.backup-<timestamp>`
+- leave global `~/.codex` untouched
+- skip auth, installation id, sessions, history, sqlite databases, logs, and other local runtime state
+
+After installation, open that project in Codex App and ask Codex to read the project entry:
+
+```text
+Read this project's AGENTS.md and list project-local skills, agents-codex, commands, and claude-compatible/plugins under .codex/.
 ```
 
 ## Phase Automation Skills
@@ -192,7 +218,7 @@ Use security-related skills only for authorized defensive testing.
 
 ### Will this overwrite an existing Codex setup?
 
-The installer backs up the current `~/.codex` before merging the new configuration.
+Global install backs up the current `~/.codex` before merging the new configuration. Project-level install writes only to the target project's `.codex/` directory and backs up an existing project-root `AGENTS.md`.
 
 ### Why is the package a folder instead of a zip?
 

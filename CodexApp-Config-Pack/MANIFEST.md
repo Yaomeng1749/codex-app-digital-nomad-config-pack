@@ -32,6 +32,12 @@ Generated:
 - Added automation command docs: `simplify`, `loop`, `brainstorm`, `write-plan`, `execute-plan`
 - Added phase automation skills with Codex UI metadata: `phase-research`, `phase-plan`, `phase-implement`, `phase-test`, `phase-review`, `phase-ship`, `phase-design`, `phase-validate`, `phase-execute`, `phase-verify`, `phase-auto`
 
+Installer support:
+
+- Global install to `~/.codex`
+- Project-level install to `<project>/.codex` via `bash install.sh --scope project --project-dir <project>`
+- Project entry shim in `<project>/AGENTS.md`
+
 Excluded:
 
 - `auth.json`
